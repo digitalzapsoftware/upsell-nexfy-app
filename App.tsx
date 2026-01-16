@@ -40,7 +40,7 @@ const App: React.FC = () => {
   const formatTime = (s: number) => `${Math.floor(s / 60)}:${(s % 60).toString().padStart(2, '0')}`;
 
   const perfectPayLink = "https://go.perfectpay.com.br/PPU38CQ6622/?upsell=true";
-  const declineLink = "https://nilsonrodrigues.shop/pacote-sistemas/?utm_source=upsellnexfy";
+  const declineLink = "https://nilsonrodrigues.shop/upsell-nexfy-codigo-fonte/";
 
   return (
     <div className="relative min-h-screen selection:bg-blue-500 selection:text-white pb-20">
@@ -246,11 +246,11 @@ const App: React.FC = () => {
               </div>
             </div>
 
-            {/* Substantial Decline Link - Updated with new requested URL */}
+            {/* Substantial Decline Link - Updated to White color and new Link */}
             <div className="text-center mt-6">
               <a 
                 href={declineLink}
-                className="text-slate-500 hover:text-white text-sm md:text-base font-bold transition-all duration-300 hover:underline underline-offset-4 opacity-70 hover:opacity-100 px-4 py-2"
+                className="text-white hover:text-blue-400 text-sm md:text-base font-bold transition-all duration-300 hover:underline underline-offset-4 opacity-80 hover:opacity-100 px-4 py-2"
               >
                 Não, quero ficar sem o App
               </a>
