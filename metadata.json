@@ -1,0 +1,8 @@
+{
+  "name": "NexFy Upsell - App Nativo",
+  "description": "Uma página de upsell de alta conversão para o aplicativo PWA da plataforma NexFy, com animações premium e design focado em vendas.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
